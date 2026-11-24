@@ -12,6 +12,7 @@ This file is generated automatically from GitHub Releases. Issues are sorted by 
 
 | Issue date | PDF | EPUB | Release |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261130/20261130-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261130/20261130-The-New-Yorker-Magazine.epub) | [View](https://github.com/dapeng89/emagzines/releases/tag/ny-20261130) |
 | 2026-11-23 | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261123/20261123-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261123/20261123-The-New-Yorker-Magazine.epub) | [View](https://github.com/dapeng89/emagzines/releases/tag/ny-20261123) |
 | 2026-11-16 | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261116/20261116-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261116/20261116-The-New-Yorker-Magazine.epub) | [View](https://github.com/dapeng89/emagzines/releases/tag/ny-20261116) |
 | 2026-11-09 | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261109/20261109-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/dapeng89/emagzines/releases/download/ny-20261109/20261109-The-New-Yorker-Magazine.epub) | [View](https://github.com/dapeng89/emagzines/releases/tag/ny-20261109) |
@@ -33,4 +34,4 @@ This file is generated automatically from GitHub Releases. Issues are sorted by 
 | 2026-10-12 | [Download](https://github.com/dapeng89/emagzines/releases/download/tm-20261012/20261012-TIME-Magazine.pdf) | [Download](https://github.com/dapeng89/emagzines/releases/download/tm-20261012/20261012-TIME-Magazine.epub) | [View](https://github.com/dapeng89/emagzines/releases/tag/tm-20261012) |
 | 2026-09-28 | [Download](https://github.com/dapeng89/emagzines/releases/download/tm-20260928/20260928-TIME-Magazine.pdf) | [Download](https://github.com/dapeng89/emagzines/releases/download/tm-20260928/20260928-TIME-Magazine.epub) | [View](https://github.com/dapeng89/emagzines/releases/tag/tm-20260928) |
 
-_Total issues: 15._
+_Total issues: 16._
